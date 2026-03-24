@@ -2,6 +2,10 @@
 
 A LaTeX template for building compilation theses (kappa + papers) at Lund University.
 
+> **Windows users:** This template requires `make` and shell scripts. Run it inside
+> [WSL 2](https://learn.microsoft.com/en-us/windows/wsl/install) (Windows Subsystem for Linux) for full
+> Makefile and shell compatibility.
+
 ## Quick start
 
 ```bash
