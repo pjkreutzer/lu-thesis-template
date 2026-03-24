@@ -102,4 +102,4 @@ The template uses two proprietary Lund University fonts and one free math font. 
 
 ## Credits
 
-Original university LaTeX template by Daniel Michalik et al. (Lund University). Build pipeline and template adaptation by Jonas Kreutzer.
+Original university LaTeX template by Daniel Michalik et al. (Lund University) and Nicholas Ford (Lund University). Build pipeline and template adaptation by Jonas Kreutzer.
