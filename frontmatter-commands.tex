@@ -1,67 +1,70 @@
 % frontmatter-commands.tex — Thesis metadata
 % Based on latex-thesis-template/thesis-example.tex
 %
-% Replace all {{PLACEHOLDER}} values with your own data.
+% Replace all placeholder values with your own data.
 % An LLM agent can do this automatically — see AGENT.md.
+%
+% Placeholders are marked with PLACEHOLDER in comments where the value
+% is clearly fake. Some fields have realistic-looking defaults.
 
-\newcommand{\myName}{Firstname Lastname}
-\newcommand{\myYear}{{{YEAR}}}
-\newcommand{\myMainTitle}{{{MAIN_TITLE}}}
-\newcommand{\mySubTitle}{{{SUBTITLE}}}
+\newcommand{\myName}{Firstname Lastname}                        % PLACEHOLDER
+\newcommand{\myYear}{2026}                                      % PLACEHOLDER
+\newcommand{\myMainTitle}{Title}                                % PLACEHOLDER
+\newcommand{\mySubTitle}{Subtitle}                              % PLACEHOLDER
 \newcommand{\myTitle}{\myMainTitle: \mySubTitle}
 
-\newcommand{\myFaculty}{{{FACULTY}}}
-\newcommand{\myDepartment}{{{DEPARTMENT}}}
-\newcommand{\myAddress}{{{DEPARTMENT_ADDRESS}}}
+\newcommand{\myFaculty}{Faculty of Superheroes}                 % PLACEHOLDER
+\newcommand{\myDepartment}{Department of Arachnology}           % PLACEHOLDER
+\newcommand{\myAddress}{Box XYZ\\SE--221 00 LUND\\Sweden}       % PLACEHOLDER
 
 \newcommand{\myDegree}{Thesis for the degree of Doctor of Philosophy}
-\newcommand{\myAdvisors}{{{ADVISOR_1}}, {{ADVISOR_2}}}
-\newcommand{\myOpponent}{{{OPPONENT}}}
+\newcommand{\myAdvisors}{Prof.~Krusty~the~Klown, Dr.~Clown~August}  % PLACEHOLDER
+\newcommand{\myOpponent}{The Joker}                             % PLACEHOLDER
 
 \newcommand{\myDefenceAnnouncement}{%
   To be presented, with the permission of the
-  \myFaculty\xspace, for public criticism in
-  \textit{{{VENUE}}} at the \myDepartment\xspace
-  on {{DEFENCE_DATE_LONG}} at {{DEFENCE_TIME}}.}
+  \myFaculty\xspace of Lund University, for public criticism in the
+  Clark Kent lecture hall (Kentsalen) at the \myDepartment\xspace
+  on Sunday, the 34th of December \myYear\xspace at 24:00.}     % PLACEHOLDER
 \newcommand{\myCoverFront}{%
   {\bfseries Cover illustration front:}
-  {{COVER_FRONT_CREDITS}}}
-\newcommand{\myCoverBack}{%
-  {\bfseries Cover illustration back:}
-  {{COVER_BACK_CREDITS}}}
+  A really pretty picture (Credits: The awesome person who made it).}  % PLACEHOLDER
+\newcommand{\myCoverBack}{}                                     % PLACEHOLDER
 \newcommand{\myFundingInformation}{%
   {\bfseries Funding information:}
-  {{FUNDING_INFO}}}
+  The thesis work was financially supported by my rich uncle.}  % PLACEHOLDER
 
 \newcommand{\mySeries}{%
-  \ISSN: {{SERIES_INFO}}}
+  \ISSN: 0000-0000 Your Department Series 000}                 % PLACEHOLDER
 
-\newcommand{\myISBNprint}{{{ISBN_PRINT}}}
-\newcommand{\myISBNpdf}{{{ISBN_PDF}}}
-\newcommand{\myFormSignDate}{{{SIGN_DATE}}}
+\newcommand{\myISBNprint}{000-00-0000-000-0}                    % PLACEHOLDER
+\newcommand{\myISBNpdf}{000-00-0000-000-0}                      % PLACEHOLDER
+\newcommand{\myFormSignDate}{2026-01-01}                         % PLACEHOLDER
 \newcommand{\myPages}{\lastbodypage}
-\newcommand{\myFormDefenceDate}{{{DEFENCE_DATE}}}
+\newcommand{\myFormDefenceDate}{2026-12-24}                      % PLACEHOLDER
 \newcommand{\myFormKeywords}{%
-  {{KEYWORDS}}}
+  keyword one, keyword two, keyword three}                      % PLACEHOLDER
 
 \newcommand{\myAbstract}{%
-{{ABSTRACT}}
-}
+This is a placeholder abstract. Replace it with a summary of your thesis,
+typically 200--300 words covering the research question, methods, main findings,
+and conclusions.
+}                                                               % PLACEHOLDER
 
 % --- Paper titles ---
-\newcommand{\PaperItitle}{{{PAPER1_TITLE}}}
-% \newcommand{\PaperIItitle}{{{PAPER2_TITLE}}}
-% \newcommand{\PaperIIItitle}{{{PAPER3_TITLE}}}
-% \newcommand{\PaperIVtitle}{{{PAPER4_TITLE}}}
+\newcommand{\PaperItitle}{The Economics of Renewable Energy in Northern Europe}  % PLACEHOLDER
+% \newcommand{\PaperIItitle}{Your Second Paper Title}
+% \newcommand{\PaperIIItitle}{Your Third Paper Title}
+% \newcommand{\PaperIVtitle}{Your Fourth Paper Title}
 
 % --- Paper authors ---
-\newcommand{\PaperIauthor}{{{PAPER1_AUTHORS}}}
-% \newcommand{\PaperIIauthor}{{{PAPER2_AUTHORS}}}
-% \newcommand{\PaperIIIauthor}{{{PAPER3_AUTHORS}}}
-% \newcommand{\PaperIVauthor}{{{PAPER4_AUTHORS}}}
+\newcommand{\PaperIauthor}{\textbf{F. Lastname}, C. Coauthor}  % PLACEHOLDER
+% \newcommand{\PaperIIauthor}{\textbf{F. Lastname}, C. Coauthor}
+% \newcommand{\PaperIIIauthor}{\textbf{F. Lastname}}
+% \newcommand{\PaperIVauthor}{\textbf{F. Lastname}, D. Coauthor}
 
 % --- Paper references ---
-\newcommand{\PaperIref}{{{PAPER1_REFERENCE}}}
-% \newcommand{\PaperIIref}{{{PAPER2_REFERENCE}}}
-% \newcommand{\PaperIIIref}{{{PAPER3_REFERENCE}}}
-% \newcommand{\PaperIVref}{{{PAPER4_REFERENCE}}}
+\newcommand{\PaperIref}{Unpublished manuscript}                 % PLACEHOLDER
+% \newcommand{\PaperIIref}{Unpublished manuscript}
+% \newcommand{\PaperIIIref}{Unpublished manuscript}
+% \newcommand{\PaperIVref}{Unpublished manuscript}
