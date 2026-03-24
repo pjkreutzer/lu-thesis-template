@@ -1,0 +1,67 @@
+% frontmatter-commands.tex — Thesis metadata
+% Based on latex-thesis-template/thesis-example.tex
+%
+% Replace all {{PLACEHOLDER}} values with your own data.
+% An LLM agent can do this automatically — see AGENT.md.
+
+\newcommand{\myName}{Firstname Lastname}
+\newcommand{\myYear}{{{YEAR}}}
+\newcommand{\myMainTitle}{{{MAIN_TITLE}}}
+\newcommand{\mySubTitle}{{{SUBTITLE}}}
+\newcommand{\myTitle}{\myMainTitle: \mySubTitle}
+
+\newcommand{\myFaculty}{{{FACULTY}}}
+\newcommand{\myDepartment}{{{DEPARTMENT}}}
+\newcommand{\myAddress}{{{DEPARTMENT_ADDRESS}}}
+
+\newcommand{\myDegree}{Thesis for the degree of Doctor of Philosophy}
+\newcommand{\myAdvisors}{{{ADVISOR_1}}, {{ADVISOR_2}}}
+\newcommand{\myOpponent}{{{OPPONENT}}}
+
+\newcommand{\myDefenceAnnouncement}{%
+  To be presented, with the permission of the
+  \myFaculty\xspace, for public criticism in
+  \textit{{{VENUE}}} at the \myDepartment\xspace
+  on {{DEFENCE_DATE_LONG}} at {{DEFENCE_TIME}}.}
+\newcommand{\myCoverFront}{%
+  {\bfseries Cover illustration front:}
+  {{COVER_FRONT_CREDITS}}}
+\newcommand{\myCoverBack}{%
+  {\bfseries Cover illustration back:}
+  {{COVER_BACK_CREDITS}}}
+\newcommand{\myFundingInformation}{%
+  {\bfseries Funding information:}
+  {{FUNDING_INFO}}}
+
+\newcommand{\mySeries}{%
+  \ISSN: {{SERIES_INFO}}}
+
+\newcommand{\myISBNprint}{{{ISBN_PRINT}}}
+\newcommand{\myISBNpdf}{{{ISBN_PDF}}}
+\newcommand{\myFormSignDate}{{{SIGN_DATE}}}
+\newcommand{\myPages}{\lastbodypage}
+\newcommand{\myFormDefenceDate}{{{DEFENCE_DATE}}}
+\newcommand{\myFormKeywords}{%
+  {{KEYWORDS}}}
+
+\newcommand{\myAbstract}{%
+{{ABSTRACT}}
+}
+
+% --- Paper titles ---
+\newcommand{\PaperItitle}{{{PAPER1_TITLE}}}
+% \newcommand{\PaperIItitle}{{{PAPER2_TITLE}}}
+% \newcommand{\PaperIIItitle}{{{PAPER3_TITLE}}}
+% \newcommand{\PaperIVtitle}{{{PAPER4_TITLE}}}
+
+% --- Paper authors ---
+\newcommand{\PaperIauthor}{{{PAPER1_AUTHORS}}}
+% \newcommand{\PaperIIauthor}{{{PAPER2_AUTHORS}}}
+% \newcommand{\PaperIIIauthor}{{{PAPER3_AUTHORS}}}
+% \newcommand{\PaperIVauthor}{{{PAPER4_AUTHORS}}}
+
+% --- Paper references ---
+\newcommand{\PaperIref}{{{PAPER1_REFERENCE}}}
+% \newcommand{\PaperIIref}{{{PAPER2_REFERENCE}}}
+% \newcommand{\PaperIIIref}{{{PAPER3_REFERENCE}}}
+% \newcommand{\PaperIVref}{{{PAPER4_REFERENCE}}}
